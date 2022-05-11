@@ -1,0 +1,1 @@
+- Scaffolding infrastructure as early as possible to avoid any deployment delays down the road
