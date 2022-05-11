@@ -1,1 +1,3 @@
 - Scaffolding infrastructure as early as possible to avoid any deployment delays down the road
+- Deployed to Github Pages 
+- Best way to pass secrets in to package.json file from .env?
